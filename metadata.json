@@ -1,0 +1,6 @@
+{
+  "name": "Someone Is Using My Name",
+  "description": "A cinematic 3D psychological thriller mystery. Investigate your own unexpected resignation across your apartment, corporate office, and building security room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
